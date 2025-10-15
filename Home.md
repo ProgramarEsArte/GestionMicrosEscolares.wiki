@@ -161,7 +161,7 @@ Para desarrollar nuevas características:
 **Home**
 ![Home](https://github.com/ProgramarEsArte/GestionMicrosEscolares/blob/main/Screenshots/home.PNG)
 
-**Choferes**
+**Lista de choferes**
 ![Lista de choferes](https://github.com/ProgramarEsArte/GestionMicrosEscolares/blob/main/Screenshots/choferes_list.PNG)
 
 **Lista de chicos**
