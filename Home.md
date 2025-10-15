@@ -164,11 +164,21 @@ Para desarrollar nuevas características:
 **Lista de choferes**
 ![Lista de choferes](https://github.com/ProgramarEsArte/GestionMicrosEscolares/blob/main/Screenshots/choferes_list.PNG)
 
+**Edicion de choferes**
+![Edicion de choferes](https://github.com/ProgramarEsArte/GestionMicrosEscolares/blob/main/Screenshots/choferes_form.PNG)
+
 **Lista de chicos**
 ![Lista de chicos](https://github.com/ProgramarEsArte/GestionMicrosEscolares/blob/main/Screenshots/chicos_list.PNG)
 
+**Edicion de chicos**
+![Edicion de chicos](https://github.com/ProgramarEsArte/GestionMicrosEscolares/blob/main/Screenshots/chicos_form.PNG)
+
+
 **Lista de micros**
 ![Lista de micros](https://github.com/ProgramarEsArte/GestionMicrosEscolares/blob/main/Screenshots/micros_list.PNG)
+
+**Edicion de micros**
+![Edicion de micros](https://github.com/ProgramarEsArte/GestionMicrosEscolares/blob/main/Screenshots/micros_form.PNG)
 
 
 ## Contribuir
