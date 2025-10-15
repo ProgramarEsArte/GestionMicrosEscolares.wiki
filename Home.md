@@ -156,6 +156,21 @@ Para desarrollar nuevas características:
    - Crear los componentes necesarios
    - Actualizar las rutas en `app.routes.ts`
 
+# Capturas del frontend
+
+**Home**
+![Home](https://github.com/ProgramarEsArte/GestionMicrosEscolares/blob/main/Screenshots/home.PNG)
+
+**Choferes**
+![Lista de choferes](https://github.com/ProgramarEsArte/GestionMicrosEscolares/blob/main/Screenshots/choferes_list.PNG)
+
+**Lista de chicos**
+![Lista de chicos](https://github.com/ProgramarEsArte/GestionMicrosEscolares/blob/main/Screenshots/chicos_list.PNG)
+
+**Lista de micros**
+![Lista de micros](https://github.com/ProgramarEsArte/GestionMicrosEscolares/blob/main/Screenshots/micros_list.PNG)
+
+
 ## Contribuir
 
 1. Hacer fork del repositorio
