@@ -218,9 +218,6 @@ Los contenedores utilizan las siguientes variables de entorno que pueden ser mod
 #### Frontend
 - `API_URL`: URL del backend
 
-# Diagrama entidad relacion
-
-![DER](https://github.com/ProgramarEsArte/GestionMicrosEscolares/blob/main/Screenshots/der.png)
 
 # Capturas del frontend
 
@@ -245,6 +242,10 @@ Los contenedores utilizan las siguientes variables de entorno que pueden ser mod
 **Edicion de micros**
 
 ![Edicion de micros](https://github.com/ProgramarEsArte/GestionMicrosEscolares/blob/main/Screenshots/micros_form.PNG)
+
+# Diagrama entidad relacion
+
+![DER](https://github.com/ProgramarEsArte/GestionMicrosEscolares/blob/main/Screenshots/der.png)
 
 
 ## Contribuir
