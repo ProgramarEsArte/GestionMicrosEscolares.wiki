@@ -243,10 +243,6 @@ Los contenedores utilizan las siguientes variables de entorno que pueden ser mod
 
 ![Edicion de micros](https://github.com/ProgramarEsArte/GestionMicrosEscolares/blob/main/Screenshots/micros_form.PNG)
 
-# Diagrama entidad relacion
-
-![DER](https://github.com/ProgramarEsArte/GestionMicrosEscolares/blob/main/Screenshots/der.png)
-
 
 ## Contribuir
 
